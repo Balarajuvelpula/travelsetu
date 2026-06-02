@@ -1,0 +1,441 @@
+{
+  "users": [
+    {
+      "id": "usr_1",
+      "name": "Balaraju",
+      "email": "balarajuvelpula3@gmail.com",
+      "role": "admin",
+      "phone": "+91 9876543210",
+      "city": "Hyderabad",
+      "createdAt": "2026-06-01T12:00:00Z"
+    },
+    {
+      "id": "usr_2",
+      "name": "Rohan Patel",
+      "email": "user@travelsetu.com",
+      "role": "user",
+      "phone": "+91 9999888877",
+      "city": "Mumbai",
+      "createdAt": "2026-06-02T10:00:00Z"
+    }
+  ],
+  "passwords": {
+    "usr_1": "admin123",
+    "usr_2": "user123"
+  },
+  "flights": [
+    {
+      "id": "fl_1",
+      "type": "flight",
+      "airline": "Air India",
+      "flightNumber": "AI-101",
+      "fromCity": "Delhi",
+      "toCity": "Mumbai",
+      "departureTime": "06:00",
+      "arrivalTime": "08:15",
+      "duration": "2h 15m",
+      "price": 5400,
+      "availableSeats": 45,
+      "classType": "Economy",
+      "stops": 0
+    },
+    {
+      "id": "fl_2",
+      "type": "flight",
+      "airline": "IndiGo",
+      "flightNumber": "6E-512",
+      "fromCity": "Delhi",
+      "toCity": "Mumbai",
+      "departureTime": "08:45",
+      "arrivalTime": "11:00",
+      "duration": "2h 15m",
+      "price": 4200,
+      "availableSeats": 58,
+      "classType": "Economy",
+      "stops": 0
+    },
+    {
+      "id": "fl_3",
+      "type": "flight",
+      "airline": "Vistara",
+      "flightNumber": "UK-985",
+      "fromCity": "Delhi",
+      "toCity": "Mumbai",
+      "departureTime": "17:30",
+      "arrivalTime": "19:50",
+      "duration": "2h 20m",
+      "price": 8900,
+      "availableSeats": 12,
+      "classType": "Business",
+      "stops": 0
+    },
+    {
+      "id": "fl_4",
+      "type": "flight",
+      "airline": "SpicJet",
+      "flightNumber": "SG-234",
+      "fromCity": "Bengaluru",
+      "toCity": "Delhi",
+      "departureTime": "14:10",
+      "arrivalTime": "16:55",
+      "duration": "2h 45m",
+      "price": 5100,
+      "availableSeats": 32,
+      "classType": "Economy",
+      "stops": 1
+    },
+    {
+      "id": "fl_5",
+      "type": "flight",
+      "airline": "IndiGo",
+      "flightNumber": "6E-881",
+      "fromCity": "Mumbai",
+      "toCity": "Goa",
+      "departureTime": "11:15",
+      "arrivalTime": "12:30",
+      "duration": "1h 15m",
+      "price": 3100,
+      "availableSeats": 8,
+      "classType": "Economy",
+      "stops": 0
+    },
+    {
+      "id": "fl_6",
+      "type": "flight",
+      "airline": "Air India",
+      "flightNumber": "AI-404",
+      "fromCity": "Hyderabad",
+      "toCity": "Bengaluru",
+      "departureTime": "21:00",
+      "arrivalTime": "22:15",
+      "duration": "1h 15m",
+      "price": 3800,
+      "availableSeats": 24,
+      "classType": "Economy",
+      "stops": 0
+    }
+  ],
+  "trains": [
+    {
+      "id": "tr_1",
+      "type": "train",
+      "trainName": "Rajdhani Express",
+      "trainNumber": "12951",
+      "fromCity": "Mumbai",
+      "toCity": "Delhi",
+      "departureTime": "17:00",
+      "arrivalTime": "08:30",
+      "duration": "15h 30m",
+      "price": 2950,
+      "availableSeats": 120,
+      "classType": "3A",
+      "frequency": "Daily"
+    },
+    {
+      "id": "tr_2",
+      "type": "train",
+      "trainName": "Shatabdi Express",
+      "trainNumber": "12002",
+      "fromCity": "Delhi",
+      "toCity": "Jaipur",
+      "departureTime": "06:10",
+      "arrivalTime": "10:40",
+      "duration": "4h 30m",
+      "price": 1100,
+      "availableSeats": 84,
+      "classType": "SL",
+      "frequency": "Daily"
+    },
+    {
+      "id": "tr_3",
+      "type": "train",
+      "trainName": "Duronto Express",
+      "trainNumber": "12260",
+      "fromCity": "Kolkata",
+      "toCity": "Delhi",
+      "departureTime": "16:15",
+      "arrivalTime": "10:30",
+      "duration": "18h 15m",
+      "price": 3150,
+      "availableSeats": 48,
+      "classType": "2A",
+      "frequency": "Tue, Thu, Fri"
+    },
+    {
+      "id": "tr_4",
+      "type": "train",
+      "trainName": "Gatimaan Express",
+      "trainNumber": "12050",
+      "fromCity": "Delhi",
+      "toCity": "Agra",
+      "departureTime": "08:10",
+      "arrivalTime": "09:50",
+      "duration": "1h 40m",
+      "price": 850,
+      "availableSeats": 160,
+      "classType": "1A",
+      "frequency": "Except Fri"
+    }
+  ],
+  "buses": [
+    {
+      "id": "bs_1",
+      "type": "bus",
+      "operatorName": "Zingbus",
+      "busType": "AC Sleeper",
+      "fromCity": "Delhi",
+      "toCity": "Jaipur",
+      "departureTime": "22:30",
+      "arrivalTime": "04:45",
+      "duration": "6h 15m",
+      "price": 650,
+      "availableSeats": 18,
+      "rating": 4.3
+    },
+    {
+      "id": "bs_2",
+      "type": "bus",
+      "operatorName": "VRL Travels",
+      "busType": "Luxury Volvo",
+      "fromCity": "Bengaluru",
+      "toCity": "Goa",
+      "departureTime": "19:00",
+      "arrivalTime": "07:30",
+      "duration": "12h 30m",
+      "price": 1450,
+      "availableSeats": 26,
+      "rating": 4.1
+    },
+    {
+      "id": "bs_3",
+      "type": "bus",
+      "operatorName": "IntrCity SmartBus",
+      "busType": "AC Seater",
+      "fromCity": "Mumbai",
+      "toCity": "Pune",
+      "departureTime": "08:30",
+      "arrivalTime": "11:45",
+      "duration": "3h 15m",
+      "price": 380,
+      "availableSeats": 35,
+      "rating": 4.6
+    },
+    {
+      "id": "bs_4",
+      "type": "bus",
+      "operatorName": "SRS Travels",
+      "busType": "AC Sleeper",
+      "fromCity": "Hyderabad",
+      "toCity": "Bengaluru",
+      "departureTime": "22:00",
+      "arrivalTime": "06:00",
+      "duration": "8h 00m",
+      "price": 950,
+      "availableSeats": 12,
+      "rating": 4.2
+    }
+  ],
+  "hotels": [
+    {
+      "id": "ht_1",
+      "type": "hotel",
+      "name": "Taj Mahal Palace",
+      "city": "Mumbai",
+      "address": "Apollo Bandar, Colaba, Mumbai, Maharashtra 400001",
+      "pricePerNight": 18500,
+      "rating": 4.9,
+      "availableRooms": 15,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Gym",
+        "Ocean View",
+        "Bar"
+      ],
+      "description": "The iconic flagship hotel of Taj Group, offering unrivaled views of the Arabian Sea and the Gateway of India.",
+      "image": "mumbai_taj"
+    },
+    {
+      "id": "ht_2",
+      "type": "hotel",
+      "name": "The Leela Palace",
+      "city": "Delhi",
+      "address": "Diplomatic Enclave, Chanakyapuri, New Delhi 110023",
+      "pricePerNight": 15000,
+      "rating": 4.8,
+      "availableRooms": 10,
+      "amenities": [
+        "WiFi",
+        "Rooftop Pool",
+        "Luxury Spa",
+        "24/7 Dining"
+      ],
+      "description": "Superb luxury in the heart of Chanakyapuri, showcasing traditional Indian artistry balanced with modern amenities.",
+      "image": "delhi_leela"
+    },
+    {
+      "id": "ht_3",
+      "type": "hotel",
+      "name": "Marriott Resort & Spa",
+      "city": "Goa",
+      "address": "Miramar, Panaji, Goa 403001",
+      "pricePerNight": 9500,
+      "rating": 4.5,
+      "availableRooms": 22,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Beach Access",
+        "Casino",
+        "Kids Club"
+      ],
+      "description": "An oceanfront destination located at the edge of the Miramar Beach, ideal for a memorable coastal retreat.",
+      "image": "goa_marriott"
+    },
+    {
+      "id": "ht_4",
+      "type": "hotel",
+      "name": "Radisson Blu Plaza",
+      "city": "Hyderabad",
+      "address": "Road No 6, Banjara Hills, Hyderabad 500034",
+      "pricePerNight": 6200,
+      "rating": 4.4,
+      "availableRooms": 30,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Airport Shuttle",
+        "Lounge"
+      ],
+      "description": "Premium modern business-leisure hotel positioned cleanly in the vibrant upscale district of Banjara Hills.",
+      "image": "hyd_radisson"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bkg_1",
+      "userId": "usr_2",
+      "userEmail": "user@travelsetu.com",
+      "userName": "Rohan Patel",
+      "itemType": "flight",
+      "itemId": "fl_1",
+      "itemDetails": {
+        "title": "Air India (AI-101)",
+        "subtitle": "Delhi to Mumbai | Class: Economy",
+        "from": "Delhi",
+        "to": "Mumbai",
+        "departureTime": "06:00",
+        "arrivalTime": "08:15",
+        "duration": "2h 15m",
+        "additionalInfo": "No luggage fee. Flight AI-101."
+      },
+      "passengers": [
+        {
+          "name": "Rohan Patel",
+          "age": 28,
+          "gender": "Male",
+          "seatOrRoomNo": "12C"
+        }
+      ],
+      "startDate": "2026-06-15",
+      "totalAmount": 5400,
+      "paymentMethod": "Credit Card",
+      "paymentDetails": {
+        "cardBrand": "Visa",
+        "last4": "4242",
+        "transactionId": "TXN-7719283-TRV"
+      },
+      "status": "confirmed",
+      "createdAt": "2026-06-02T11:20:00Z"
+    },
+    {
+      "id": "bkg_2",
+      "userId": "usr_2",
+      "userEmail": "user@travelsetu.com",
+      "userName": "Rohan Patel",
+      "itemType": "hotel",
+      "itemId": "ht_3",
+      "itemDetails": {
+        "title": "Marriott Resort & Spa",
+        "subtitle": "Goa, Miramar Beach",
+        "from": "Goa",
+        "to": "Goa",
+        "departureTime": "14:00 (Check-in)",
+        "arrivalTime": "12:00 (Check-out)",
+        "additionalInfo": "Includes breakfast & complimentary WiFi"
+      },
+      "passengers": [
+        {
+          "name": "Rohan Patel",
+          "age": 28,
+          "gender": "Male",
+          "seatOrRoomNo": "Room 304"
+        }
+      ],
+      "startDate": "2026-06-20",
+      "endDate": "2026-06-23",
+      "totalAmount": 28500,
+      "paymentMethod": "UPI",
+      "paymentDetails": {
+        "cardBrand": "UPI / GooglePay",
+        "last4": "SETU",
+        "transactionId": "TXN-1019281-TRV"
+      },
+      "status": "confirmed",
+      "createdAt": "2026-06-02T11:45:00Z"
+    }
+  ],
+  "sqlLogs": [
+    {
+      "timestamp": "2026-06-02T17:54:49.279Z",
+      "query": "SELECT * FROM buses WHERE from_city LIKE '%Delhi%' AND to_city LIKE '%Mumbai%'",
+      "durationMs": 3.3
+    },
+    {
+      "timestamp": "2026-06-02T17:54:43.936Z",
+      "query": "SELECT * FROM trains WHERE from_city LIKE '%Delhi%' AND to_city LIKE '%Mumbai%'",
+      "durationMs": 4
+    },
+    {
+      "timestamp": "2026-06-02T17:54:06.631Z",
+      "query": "SELECT * FROM flights WHERE departure_city LIKE '%Delhi%' AND destination_city LIKE '%Mumbai%' AND class_type = 'Economy'",
+      "durationMs": 8.2
+    },
+    {
+      "timestamp": "2026-06-02T17:54:06.626Z",
+      "query": "SELECT * FROM flights WHERE departure_city LIKE '%Delhi%' AND destination_city LIKE '%Mumbai%' AND class_type = 'Economy'",
+      "durationMs": 11
+    },
+    {
+      "timestamp": "2026-06-02T17:48:46.003Z",
+      "query": "SELECT * FROM flights WHERE departure_city LIKE '%Delhi%' AND destination_city LIKE '%Mumbai%' AND class_type = 'Economy'",
+      "durationMs": 12.4
+    },
+    {
+      "timestamp": "2026-06-02T17:48:45.994Z",
+      "query": "SELECT * FROM flights WHERE departure_city LIKE '%Delhi%' AND destination_city LIKE '%Mumbai%' AND class_type = 'Economy'",
+      "durationMs": 8.4
+    },
+    {
+      "timestamp": "2026-06-02T17:48:45.898Z",
+      "query": "SELECT password_hash FROM user_credentials WHERE user_id = 'usr_2'",
+      "durationMs": 10.3
+    },
+    {
+      "timestamp": "2026-06-02T17:48:45.896Z",
+      "query": "SELECT * FROM users WHERE LOWER(email) = 'user@travelsetu.com' LIMIT 1",
+      "durationMs": 9.4
+    },
+    {
+      "timestamp": "2026-06-02T11:20:00Z",
+      "query": "INSERT INTO bookings (id, userId, itemType, itemId, totalAmount, payment_status, status) VALUES ('bkg_1', 'usr_2', 'flight', 'fl_1', 5400, 'PAID', 'confirmed')",
+      "durationMs": 14.2
+    },
+    {
+      "timestamp": "2026-06-02T11:45:00Z",
+      "query": "INSERT INTO bookings (id, userId, itemType, itemId, totalAmount, payment_status, status) VALUES ('bkg_2', 'usr_2', 'hotel', 'ht_3', 28500, 'PAID', 'confirmed')",
+      "durationMs": 16.1
+    }
+  ]
+}
